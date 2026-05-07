@@ -5,6 +5,7 @@ export default defineConfig({
   fullyParallel: true,  // ye already hai
  
   use: {
+    baseURL:'https://www.saucedemo.com',
     headless: false,
     trace: 'on-first-retry',
   },
